@@ -18,7 +18,7 @@ For bugs, it helps a lot to include your VS Code version (**Help → About**), y
 
 ## Command Utility Pro
 
-The free version holds 15 snippets. [Pro](https://ryandware.gumroad.com/l/qpyiqp) is a one-time purchase that removes the limit. For help with a purchase or license key, reply to your Gumroad receipt email.
+The free version holds 15 snippets. [Pro](https://ryandware.gumroad.com/l/qpyiqp) is a one-time purchase that removes the limit and lets you share snippets with your team. Teammates use shared snippets for free. For help with a purchase or license key, reply to your Gumroad receipt email.
 
 ## Privacy
 
