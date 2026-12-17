@@ -16,6 +16,8 @@ This repository is the place for feedback. [Open an issue](../../issues/new/choo
 
 For bugs, it helps a lot to include your VS Code version (**Help → About**), your operating system, and the steps that cause the problem.
 
+Questions, tips, or just want to chat? [Join the community Discord](https://discord.gg/V75awbtTxs).
+
 ## Command Utility Pro
 
 The free version holds 15 snippets. [Pro](https://ryandware.gumroad.com/l/qpyiqp) is a one-time purchase that removes the limit and lets you share as many snippets with your team as you like (the free version shares 3). Teammates use shared snippets for free. For help with a purchase or license key, reply to your Gumroad receipt email.
