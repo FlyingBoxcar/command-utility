@@ -8,6 +8,8 @@ A VS Code extension. Select some code, press `Ctrl+Cmd+S` (`Ctrl+Alt+S` on Windo
 
 ![Select code, press Ctrl+Cmd+S, name it, then type /name to insert it](images/demo.gif)
 
+<img src="images/sidebar.png" alt="The Command Utility sidebar: snippets grouped into git, js, python, react and sql folders" width="460">
+
 **[Install from the VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=ryanddware.command-utility)**: the Marketplace page has the full guide to features, shortcuts and team snippets.
 
 ## Report a bug or suggest a feature
